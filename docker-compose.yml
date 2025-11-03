@@ -1,0 +1,6 @@
+services:
+  chat-bot:
+    build: .
+    container_name: google-chat-bot
+    ports:
+      - "8080:8080"

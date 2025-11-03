@@ -1,0 +1,14 @@
+Ignore the environment file, which contains secrets
+
+
+
+Python cache
+
+pycache/
+*.pyc
+
+IDE folders
+
+.vscode/
+.idea/ .env
+.env
